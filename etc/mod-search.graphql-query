@@ -83,6 +83,11 @@ query($cql: String, $offset: Int, $limit: Int) {
       }
       holdingsRecords2(limit: 100) {
         hrid
+	illPolicy {
+          id
+          name
+          source
+        }
         temporaryLocation {
           institution { name }
           library { name }
