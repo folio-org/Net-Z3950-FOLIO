@@ -5,6 +5,7 @@
 * Fix problems with certain diacritics stripping. Fixes ZF-125.
 * Correctly interpret UTF-8 search terms. Fixes ZF-119.
 * Correctly interpret UTF-8 search terms when submitted as CQL. Fixes ZF-128.
+* When fetching MARC records from SRS, pass `includeShared=true` so that consortium member tenants can retrieve the MARC records of shared instances from the central tenant. Fixes ZF-107.
 
 ## 4.4.1 (Thu 30 Apr 2026 13:06:47 BST)
 
