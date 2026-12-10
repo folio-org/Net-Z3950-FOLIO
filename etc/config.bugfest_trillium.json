@@ -12,6 +12,8 @@
     "field": "852",
     "indicators": [" "," "],
     "holdingsElements": {
+      "8": "_illPolicyName",
+      "9": "_illPolicySource"
     },
     "itemElements": {
       "d": "_permanentLocation",
