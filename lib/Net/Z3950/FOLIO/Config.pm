@@ -229,7 +229,9 @@ Net::Z3950::FOLIO::Config - configuration file for the FOLIO Z39.50 gateway
       "field": "952",
       "indicators": [" ", " "],
       "holdingsElements": {
-        "t": "copyNumber"
+        "t": "copyNumber",
+        "8": "_illPolicyName",
+        "9": "_illPolicySource"
       },
       "itemElements": {
         "b": "itemId",
@@ -540,6 +542,10 @@ Z39.50 record, assigned names that begin with underscores:
 =item C<_accessionNumber>
 
 =item C<_copyNumber>
+
+=item C<_illPolicyName>
+
+=item C<_illPolicySource>
 
 =item C<_descriptionOfPieces>
 
