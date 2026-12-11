@@ -1,6 +1,6 @@
 {
   "okapi": {
-    "url": "https://folio-snapshot-okapi.dev.folio.org",
+    "url": "https://folio-etesting-snapshot-kong.ci.folio.org",
     "tenant": "diku"
   },
   "login": {
