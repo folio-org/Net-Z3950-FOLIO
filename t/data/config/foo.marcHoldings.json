@@ -4,7 +4,9 @@
     "field": "952",
     "indicators": [" ", " "],
     "holdingsElements": {
-      "t": "copyNumber"
+      "t": "copyNumber",
+      "8": "_illPolicyName",
+      "9": "_illPolicySource"
     },
     "itemElements": {
       "b": "itemId",

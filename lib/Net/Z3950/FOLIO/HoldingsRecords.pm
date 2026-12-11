@@ -78,6 +78,8 @@ sub _makeSingleHoldingsRecord {
         [ '_callNumberSuffix', $holding->{callNumberSuffix} ],
         [ 'shelvingData', _makeShelvingData($holding) ],
         [ 'copyNumber', $holding->{copyNumber} ], # 852 $t
+        [ '_illPolicyName', $holding->{illPolicy}->{name} ], # 852 $8
+        [ '_illPolicySource', $holding->{illPolicy}->{source} ], # 852 $8
         [ 'publicNote', _makePublicNote($holding) ], # 852 $z
         [ 'reproductionNote', _notesOfType($holding->{notes}, qr/reproduction/i) ], # 843
         [ 'termsUseRepro', _makeTermsUseRepro($marc) ], # 845
