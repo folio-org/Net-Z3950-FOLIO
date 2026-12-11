@@ -18,6 +18,7 @@
     "1108": "source",
     "1155": "source",
     "1211": "oclc",
+    "9993": "holdings.id",
     "9994": {
       "cql": "title",
       "relation": "all"
