@@ -191,6 +191,10 @@
     "holdingsTypeId": null,
     "hrid": "b2245518-elere",
     "id": "697448a8-a428-11ea-b7fc-94e55e224816",
+    "illPolicy": {
+      "name": "Will lend",
+      "source": "local"
+    },
     "illPolicyId": null,
     "instanceId": "2ff48cb6-a41c-11ea-8d99-9ee25e224816",
     "metadata": null,
