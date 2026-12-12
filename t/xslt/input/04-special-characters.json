@@ -1,0 +1,25 @@
+{
+  "id": "00000000-0000-4000-8000-000000000004",
+  "hrid": "in00000000004",
+  "source": "FOLIO",
+  "title": "Ampersands & angle <brackets> & \"quotes\" & 'apostrophes': Ünïcödé façade — 東京 — עברית",
+  "contributors": [
+    { "name": "Dvořák, Antonín", "primary": true },
+    { "name": "Søren Kierkegaard", "primary": false },
+    { "name": "李白", "primary": false }
+  ],
+  "publication": [
+    { "place": "Zürich", "publisher": "Verlag für Sonderzeichen & Söhne", "dateOfPublication": "2025", "role": null }
+  ],
+  "subjects": [
+    { "value": "Diacritics -- Ã, Ç, Ğ, Ł, Ñ, Ø" },
+    { "value": "Mathematics -- ∑, ∞, ≤, ≠" }
+  ],
+  "notes": [
+    { "note": "Contains <markup> that must be escaped & preserved.", "staffOnly": false }
+  ],
+  "identifiers": [
+    { "identifierTypeId": "8261054f-be78-422d-bd51-4ed9f33c3422", "value": "978-3-16-148410-0 (pbk. : €20)" }
+  ],
+  "languages": [ "ger", "jpn", "heb" ]
+}

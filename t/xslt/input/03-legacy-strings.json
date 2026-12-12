@@ -1,0 +1,40 @@
+{
+  "id": "00000000-0000-4000-8000-000000000003",
+  "hrid": "in00000000003",
+  "source": "MARC",
+  "title": "Record in the older inventory-storage shape",
+  "subjects": [ "Plain-string subject one", "Plain-string subject two" ],
+  "series": [ "Plain-string series ; no. 7" ],
+  "editions": [ "First edition", "Reprinted with corrections" ],
+  "contributors": [
+    {
+      "name": "Legacy, Lorna",
+      "contributorNameTypeId": "2b94c631-fca9-4892-a730-03ee529ffe2a",
+      "contributorNameType": { "id": "2b94c631-fca9-4892-a730-03ee529ffe2a", "name": "Personal name", "ordering": "1" },
+      "contributorTypeId": null,
+      "contributorTypeText": null,
+      "primary": true
+    }
+  ],
+  "identifiers": [
+    {
+      "identifierTypeId": "8261054f-be78-422d-bd51-4ed9f33c3422",
+      "identifierTypeObject": { "id": "8261054f-be78-422d-bd51-4ed9f33c3422", "name": "ISBN" },
+      "value": "0-19-852663-6"
+    }
+  ],
+  "publication": [
+    { "place": "Oxford", "publisher": "Clarendon Press", "dateOfPublication": "c1990", "role": null }
+  ],
+  "classifications": [
+    {
+      "classificationNumber": "QA76.73.P22",
+      "classificationTypeId": "ce176ace-a53e-4b4d-aa89-725ed7b2edac",
+      "classificationType": { "id": "ce176ace-a53e-4b4d-aa89-725ed7b2edac", "name": "LC" }
+    }
+  ],
+  "notes": [ { "note": "Old-style note without type.", "staffOnly": false } ],
+  "languages": [ "eng" ],
+  "instanceTypeId": "6312d172-f0cf-40f6-b27d-9fa8feaf332f",
+  "previouslyHeld": false
+}

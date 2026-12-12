@@ -1,0 +1,39 @@
+<record>
+<leader>00000nam a22000003  4500</leader>
+<controlfield tag="001">in00000000004</controlfield>
+<datafield tag="020" ind1=" " ind2=" ">
+<subfield code="a">978-3-16-148410-0 (pbk. : €20)</subfield>
+</datafield>
+<datafield tag="100" ind1="1" ind2=" ">
+<subfield code="a">Dvořák, Antonín</subfield>
+</datafield>
+<datafield tag="245" ind1="0" ind2="0">
+<subfield code="a">Ampersands &amp; angle &lt;brackets&gt; &amp; &quot;quotes&quot; &amp; 'apostrophes': Ünïcödé façade — 東京 — עברית</subfield>
+</datafield>
+<datafield tag="264" ind1=" " ind2="1">
+<subfield code="a">Zürich</subfield>
+<subfield code="b">Verlag für Sonderzeichen &amp; Söhne</subfield>
+<subfield code="c">2025</subfield>
+</datafield>
+<datafield tag="500" ind1=" " ind2=" ">
+<subfield code="a">Contains &lt;markup&gt; that must be escaped &amp; preserved.</subfield>
+</datafield>
+<datafield tag="653" ind1=" " ind2=" ">
+<subfield code="a">Diacritics -- Ã, Ç, Ğ, Ł, Ñ, Ø</subfield>
+</datafield>
+<datafield tag="653" ind1=" " ind2=" ">
+<subfield code="a">Mathematics -- ∑, ∞, ≤, ≠</subfield>
+</datafield>
+<datafield tag="700" ind1="1" ind2=" ">
+<subfield code="a">Søren Kierkegaard</subfield>
+</datafield>
+<datafield tag="700" ind1="1" ind2=" ">
+<subfield code="a">李白</subfield>
+</datafield>
+<datafield tag="883" ind1="0" ind2=" ">
+<subfield code="a">Generated from FOLIO inventory instance by Net::Z3950::FOLIO</subfield>
+</datafield>
+<datafield tag="999" ind1="f" ind2="f">
+<subfield code="i">00000000-0000-4000-8000-000000000004</subfield>
+</datafield>
+</record>

@@ -1,0 +1,22 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:classification authority="XYZ 123">XYZ 123</mods:classification>
+<mods:name>
+<mods:displayForm>Unknown, Contributor</mods:displayForm>
+</mods:name>
+<mods:identifier type="ffffffff-ffff-4fff-8fff-ffffffffffff">local-id-0001</mods:identifier>
+<mods:identifier type="ffffffff-ffff-4fff-8fff-fffffffffffe">local-id-0002</mods:identifier>
+<mods:physicalDescription/>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">xxx</mods:languageTerm>
+</mods:language>
+<mods:titleInfo>
+<mods:title>Record whose reference-data IDs are not known to any stylesheet</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601"/>
+<mods:recordChangeDate encoding="iso8601"/>
+<mods:recordIdentifier source="LINKED_DATA">in00000000007</mods:recordIdentifier>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000007</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000007</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>

@@ -1,0 +1,25 @@
+<record>
+<leader>00000nam a22000003  4500</leader>
+<controlfield tag="001">in00000000005</controlfield>
+<datafield tag="245" ind1="0" ind2="0">
+<subfield code="a">Record full of nulls and empty lists</subfield>
+</datafield>
+<datafield tag="500" ind1=" " ind2=" ">
+<subfield code="a"/>
+</datafield>
+<datafield tag="700" ind1="1" ind2=" ">
+<subfield code="a">Nobody, Primary</subfield>
+</datafield>
+<datafield tag="700" ind1="1" ind2=" ">
+<subfield code="a"/>
+</datafield>
+<datafield tag="856" ind1="4" ind2="0">
+<subfield code="u"/>
+</datafield>
+<datafield tag="883" ind1="0" ind2=" ">
+<subfield code="a">Generated from FOLIO inventory instance by Net::Z3950::FOLIO</subfield>
+</datafield>
+<datafield tag="999" ind1="f" ind2="f">
+<subfield code="i">00000000-0000-4000-8000-000000000005</subfield>
+</datafield>
+</record>
