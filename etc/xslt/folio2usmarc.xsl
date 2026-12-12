@@ -4,10 +4,10 @@
   Net::Z3950::FOLIO::Record::prettyXML) into MARCXML, for use when no
   SRS MARC record is available for an instance.
 
-  Kept deliberately simple so that it works with XML::XSLT, which
-  supports only a subset of XSLT 1.0: in particular, predicates are
-  treated as positional indexes (so [primary='1'] does not work), and
-  comparison tests must not contain spaces.
+  This is a simple proof-of-concept mapping, not a complete one.
+
+  JSON booleans arrive as 1 (true) and 0 (false); null values arrive
+  as empty elements.
 -->
 <xsl:stylesheet version="1.0"
     xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -59,12 +59,10 @@
       </xsl:for-each>
 
       <!-- Primary contributor -->
-      <xsl:for-each select="contributors">
-        <xsl:if test="primary='1'">
-          <datafield tag="100" ind1="1" ind2=" ">
-            <subfield code="a"><xsl:value-of select="name"/></subfield>
-          </datafield>
-        </xsl:if>
+      <xsl:for-each select="contributors[primary='1']">
+        <datafield tag="100" ind1="1" ind2=" ">
+          <subfield code="a"><xsl:value-of select="name"/></subfield>
+        </datafield>
       </xsl:for-each>
 
       <!-- Title -->
@@ -82,14 +80,19 @@
       </xsl:for-each>
 
       <!-- Publication: only if there is at least one subfield, since
-           MARC::Record rejects empty fields. XML::XSLT has no "or",
-           hence the choose. -->
-      <xsl:for-each select="publication">
-        <xsl:choose>
-          <xsl:when test="place/text()"><xsl:call-template name="field264"/></xsl:when>
-          <xsl:when test="publisher/text()"><xsl:call-template name="field264"/></xsl:when>
-          <xsl:when test="dateOfPublication/text()"><xsl:call-template name="field264"/></xsl:when>
-        </xsl:choose>
+           MARC::Record rejects empty fields -->
+      <xsl:for-each select="publication[place/text() or publisher/text() or dateOfPublication/text()]">
+        <datafield tag="264" ind1=" " ind2="1">
+          <xsl:if test="place/text()">
+            <subfield code="a"><xsl:value-of select="place"/></subfield>
+          </xsl:if>
+          <xsl:if test="publisher/text()">
+            <subfield code="b"><xsl:value-of select="publisher"/></subfield>
+          </xsl:if>
+          <xsl:if test="dateOfPublication/text()">
+            <subfield code="c"><xsl:value-of select="dateOfPublication"/></subfield>
+          </xsl:if>
+        </datafield>
       </xsl:for-each>
 
       <!-- Physical description -->
@@ -112,12 +115,10 @@
       </xsl:for-each>
 
       <!-- Public notes -->
-      <xsl:for-each select="notes">
-        <xsl:if test="staffOnly!='1'">
-          <datafield tag="500" ind1=" " ind2=" ">
-            <subfield code="a"><xsl:value-of select="note"/></subfield>
-          </datafield>
-        </xsl:if>
+      <xsl:for-each select="notes[not(staffOnly='1')]">
+        <datafield tag="500" ind1=" " ind2=" ">
+          <subfield code="a"><xsl:value-of select="note"/></subfield>
+        </datafield>
       </xsl:for-each>
 
       <!-- Subjects: either plain strings or objects with a "value" -->
@@ -133,12 +134,10 @@
       </xsl:for-each>
 
       <!-- Other contributors -->
-      <xsl:for-each select="contributors">
-        <xsl:if test="primary!='1'">
-          <datafield tag="700" ind1="1" ind2=" ">
-            <subfield code="a"><xsl:value-of select="name"/></subfield>
-          </datafield>
-        </xsl:if>
+      <xsl:for-each select="contributors[not(primary='1')]">
+        <datafield tag="700" ind1="1" ind2=" ">
+          <subfield code="a"><xsl:value-of select="name"/></subfield>
+        </datafield>
       </xsl:for-each>
 
       <!-- Electronic access -->
@@ -166,21 +165,6 @@
         </datafield>
       </xsl:for-each>
     </record>
-  </xsl:template>
-
-  <!-- Called with a <publication> element as the context node -->
-  <xsl:template name="field264">
-    <datafield tag="264" ind1=" " ind2="1">
-      <xsl:if test="place/text()">
-        <subfield code="a"><xsl:value-of select="place"/></subfield>
-      </xsl:if>
-      <xsl:if test="publisher/text()">
-        <subfield code="b"><xsl:value-of select="publisher"/></subfield>
-      </xsl:if>
-      <xsl:if test="dateOfPublication/text()">
-        <subfield code="c"><xsl:value-of select="dateOfPublication"/></subfield>
-      </xsl:if>
-    </datafield>
   </xsl:template>
 
 </xsl:stylesheet>

@@ -9,6 +9,7 @@
 * Support ILL Policy (name and source) in MARC holdings. Fixes ZF-129.
 * Create MARC record on the fly, when not present in SRS, using configured XSLT stylesheet. Fixes ZF-130, although we need a much better `etc/xslt/folio2usmarc.xls` stylesheet.
 * Add self-contained test-suite for XSLT transformations in `t/xslt`. Fixes ZF-132.
+* Switch XSLT processor from the unmaintained, partial XML::XSLT to XML::LibXSLT (libxslt), which supports all of XSLT 1.0 and EXSLT. Stylesheets are now compiled once and cached; relative `xsl:include`, `xsl:import` and `document()` references are resolved against the stylesheet's own location; stylesheets may not access the network or write files; and transformation errors are reported as diagnostics. As a result, the MODS mapping now includes `<mods:issuance>` and holdings-note types, the test MARCXML and OPAC mappings now have leaders, and generated MARCXML carries its namespace. The unused network `xsl:include` of `MARC21slimUtils.xsl` has been removed from the test stylesheets. Fixes ZF-133.
 
 ## 4.4.1 (Thu 30 Apr 2026 13:06:47 BST)
 

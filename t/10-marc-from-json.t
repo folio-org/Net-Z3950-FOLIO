@@ -82,15 +82,7 @@ sub fetchUSMARC {
 	COMP => 'F',
     };
 
-    # XML::XSLT prints harmless "get-node-from-path" warnings directly
-    # to STDERR for every comparison in the stylesheet, so silence them
-    open(my $savedStderr, '>&', \*STDERR) or die "can't dup STDERR: $!";
-    open(STDERR, '>', '/dev/null') or die "can't redirect STDERR: $!";
-    eval { Net::Z3950::FOLIO::_fetch_handler_wrapper($args) };
-    my $err = $@;
-    open(STDERR, '>&', $savedStderr) or die "can't restore STDERR: $!";
-    die $err if $err;
-
+    Net::Z3950::FOLIO::_fetch_handler_wrapper($args);
     return $args;
 }
 

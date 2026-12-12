@@ -471,7 +471,11 @@ replace all vowels with asterisks.
 
 If provided, a mapping of XML element-set names to the names of XSLT 1.0 stylesheets, relative to the location of the top-level configuration file. These stylesheets must be provided as part of the broader configuration. When an XML record is requested in non-standard format (i.e. record-syntax is `xml` and element-set name is not `raw`, `usmarc` or `opac`), the raw XML record is processed using the nominated XSLT stylesheet and the reslt is returned. This facility can be used to provide clients with, for example, MODS records.
 
+Stylesheets are processed by `libxslt`, via the Perl module `XML::LibXSLT`, which implements all of XSLT 1.0 and the EXSLT extensions.
+
 **NOTE.** Only XSLT 1.0 is supported: not XSLT 2.0. (There seems to be no Perl module that implements XSLT 2.0.)
+
+**NOTE.** For security, stylesheets may not access the network or write files. In particular, `xsl:include` and `xsl:import` may refer only to local files, and so may the `document()` function.
 
 ## `noMarcFromJson`
 

@@ -22,7 +22,8 @@ WriteMakefile(
 	Unicode::Diacritic::Strip => 0.13,
 	Test::Differences => 0.61,
 	Params::ValidationCompiler => 0.30,
-	XML::XSLT => 0.48,
+	XML::LibXML => 2.0,
+	XML::LibXSLT => 1.80,
     },
     META_ADD => {
 	no_index => {
