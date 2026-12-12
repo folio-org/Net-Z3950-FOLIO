@@ -58,6 +58,8 @@ sub _compileConfig {
 		or Net::Z3950::FOLIO::_throw(1, "can't open XSLT stylesheet file '$path/$filename': $!");
 	    { local $/; $esets->{$setname} = <$fh> };
 	    $fh->close();
+	    # Remember where it came from, so relative xsl:include etc. work
+	    $cfg->{_xmlElementSetFiles}->{$setname} = "$path/$filename";
 	}
     }
 
@@ -715,7 +717,11 @@ replace all vowels with asterisks.
 
 If provided, a mapping of XML element-set names to the names of XSLT 1.0 stylesheets, relative to the location of the top-level configuration file. These stylesheets must be provided as part of the broader configuration. When an XML record is requested in non-standard format (i.e. record-syntax is C<xml> and element-set name is not C<raw>, C<usmarc> or C<opac>), the raw XML record is processed using the nominated XSLT stylesheet and the reslt is returned. This facility can be used to provide clients with, for example, MODS records.
 
+Stylesheets are processed by C<libxslt>, via the Perl module C<XML::LibXSLT>, which implements all of XSLT 1.0 and the EXSLT extensions.
+
 B<NOTE.> Only XSLT 1.0 is supported: not XSLT 2.0. (There seems to be no Perl module that implements XSLT 2.0.)
+
+B<NOTE.> For security, stylesheets may not access the network or write files. In particular, C<xsl:include> and C<xsl:import> may refer only to local files, and so may the C<document()> function.
 
 =head2 C<noMarcFromJson>
 
