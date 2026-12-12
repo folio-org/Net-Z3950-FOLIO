@@ -1,0 +1,34 @@
+LDR 00915nam a22002773  4500
+001     in00000000099
+010    _a2001012345
+020    _a9780123456786
+022    _a1234-5679
+035    _a(OCoLC)12345678
+100 1  _aPamphlet, Gladys
+245 00 _aThe Amazing Adventures of Captain Gladys "Stoat" Pamphlet & Her Intrepid Spaniel Stig
+250    _a2nd edition
+264  1 _aBeccles
+       _bPygmy Press
+       _c2023
+264  1 _c2024
+300    _axii, 345 pages : illustrations ; 24 cm
+490 0  _aSpaniel adventures ; 3
+500    _aIncludes index.
+653    _aSpaniels
+653    _aPygmies
+700 1  _aStig, the Spaniel
+700 1  _aTaylor, Mike
+856 40 _uhttps://example.com/gladys
+       _zOnline version
+883 0  _aGenerated from FOLIO inventory instance by Net::Z3950::FOLIO
+999 ff _i5bf370e0-8cca-4d9c-82e4-5170ab2a0a39
+952    _t3
+       _b01234567890
+       _c29
+       _e42
+       _hHD1131.S860 1989
+       _k123
+       _lUC/HP/ASR/SciASR
+       _mabc
+       _v1
+       _ya, b

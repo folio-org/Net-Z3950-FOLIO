@@ -31,6 +31,8 @@ etc/config.atplt.json
 etc/config.bugfest_nolana.json
 etc/config.bugfest_orchid.json
 etc/config.bugfest_ramsons.json
+etc/config.bugfest_sunflower.json
+etc/config.bugfest_trillium.json
 etc/config.chicago.json
 etc/config.dummy.json
 etc/config.fieldPerItem.json
@@ -55,6 +57,7 @@ etc/xslt/folio2dc.xsl
 etc/xslt/folio2marcxml.xsl
 etc/xslt/folio2mods.xsl
 etc/xslt/folio2opac.xsl
+etc/xslt/folio2usmarc.xsl
 etc/yazgfs.xml
 lib/DummyRecord.pm
 lib/Net/Z3950/FOLIO.pm
@@ -81,6 +84,7 @@ t/06-marc-holdings.t
 t/07-fetch.t
 t/08-short-session.t
 t/09-lodashGet.t
+t/10-marc-from-json.t
 t/data/config/dummy.graphql-query
 t/data/config/foo.atplt.json
 t/data/config/foo.bar.json
@@ -88,17 +92,21 @@ t/data/config/foo.baz.json
 t/data/config/foo.fieldPerItem.json
 t/data/config/foo.holdingsInEachItem.json
 t/data/config/foo.json
+t/data/config/foo.marcFromJson.json
 t/data/config/foo.marcHoldings.json
+t/data/config/foo.noMarcFromJson.json
 t/data/config/foo.postProcess.json
 t/data/config/foo.restrictToItem.json
 t/data/config/yazgfs-9996.xml
 t/data/fetch/in00000000007-opac.xml
+t/data/fetch/input-instance-nosrs.json
 t/data/fetch/input-inventory1.json
 t/data/fetch/input-marc1.json
 t/data/fetch/inventory1.xml
 t/data/fetch/marc1.opac.xml
 t/data/fetch/marc1.usmarc
 t/data/fetch/marc1.xml
+t/data/fetch/marcFromJson1.usmarc
 t/data/fetch/sorted1.json
 t/data/records/expectedMarc1.marc
 t/data/records/expectedMarc1fieldPerItem.marc

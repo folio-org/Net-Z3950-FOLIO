@@ -5,6 +5,7 @@ Jenkinsfile
 ModuleDescriptor.json
 REGRESSION
 cover_db
+cpanfile
 doc/TODO.md
 doc/srs/Loading MARC recs for OAI-PMH testing.mp4
 etc/EXTRAS/

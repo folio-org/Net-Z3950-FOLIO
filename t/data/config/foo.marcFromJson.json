@@ -1,0 +1,5 @@
+{
+  "xmlElementSets": {
+    "usmarc": "../../../etc/xslt/folio2usmarc.xsl"
+  }
+}
