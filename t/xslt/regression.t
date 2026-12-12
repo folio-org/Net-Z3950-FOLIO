@@ -3,7 +3,7 @@
 # Every FOLIO inventory JSON record in t/xslt/input/*.json is run
 # through every stylesheet in etc/xslt/*.xsl, using the same code path
 # as the Z39.50 server (JSON -> XML via Record::prettyXML, then
-# TransformXML::transformXMLRecord using XML::XSLT). Each result is
+# TransformXML::transformXMLRecord using XML::LibXSLT). Each result is
 # checked for well-formedness and compared against the expected output
 # in t/xslt/expected/<input>.<stylesheet>.xml
 #
@@ -19,10 +19,9 @@
 #	XSLT_REGENERATE=1 prove t/xslt
 #
 # Note that the expected outputs record CURRENT behaviour, warts and
-# all (for example, folio2marcxml.xsl and folio2opac.xsl produce empty
-# <leader> elements, because XML::XSLT does not support string literals
-# in xsl:value-of). They are a baseline for detecting change, not a
-# statement of correctness.
+# all (for example, folio2usmarc.xsl emits empty subfields for null
+# values). They are a baseline for detecting change, not a statement
+# of correctness.
 
 use strict;
 use warnings;
@@ -39,6 +38,7 @@ my $ROOT;
 BEGIN { $ROOT = "$FindBin::Bin/../.." }
 use lib "$ROOT/lib";
 
+use Net::Z3950::FOLIO; # for _throw(), used to report transformation errors
 use Net::Z3950::FOLIO::Record;
 use Net::Z3950::FOLIO::TransformXML qw(transformXMLRecord);
 
@@ -96,15 +96,10 @@ sub transform {
     my $rec = Net::Z3950::FOLIO::Record->new(undef, 0, decode_json(encode_utf8($json)));
     my $cfg = { xmlElementSets => { test => $xslt } };
 
-    # XML::XSLT prints harmless "get-node-from-path" warnings directly
-    # to STDERR for every comparison in a stylesheet, so silence them
-    open(my $savedStderr, '>&', \*STDERR) or die "can't dup STDERR: $!";
-    open(STDERR, '>', '/dev/null') or die "can't redirect STDERR: $!";
     my $res = eval { transformXMLRecord($cfg, $rec, 'test') };
-    my $err = $@;
-    open(STDERR, '>&', $savedStderr) or die "can't restore STDERR: $!";
-
-    if ($err) {
+    if ($@) {
+	# Errors are thrown as ZOOM::Exception-based diagnostics
+	my $err = ref $@ ? $@->addinfo() : $@;
 	$err =~ s/ at \S+ line \d+\.?\n?$//;
 	return "ERROR: $err\n";
     }
