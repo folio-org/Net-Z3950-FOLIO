@@ -8,8 +8,14 @@ use XML::LibXML;
 use XML::LibXSLT;
 
 
-# Stylesheets are compiled on first use and cached, keyed by their
-# text, so that each is parsed only once per server process.
+# Stylesheets are compiled on first use and cached, so that each is
+# parsed only once per server process. The cache key is the file the
+# stylesheet came from plus its text: the text, because configurations
+# are re-read for each session, so an edited stylesheet must not be
+# served stale, and because stylesheets passed directly (as in tests)
+# have no filename; the filename, because it is the base for resolving
+# relative includes, so the same text from two places may compile
+# differently.
 my %compiled;
 
 # Neither the FOLIO record nor a stylesheet has any business touching
