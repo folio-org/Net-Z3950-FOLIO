@@ -38,7 +38,9 @@ Net::Z3950::FOLIO::Config - configuration file for the FOLIO Z39.50 gateway
         "field": "952",
         "indicators": [" ", " "],
         "holdingsElements": {
-          "t": "copyNumber"
+          "t": "copyNumber",
+          "8": "_illPolicyName",
+          "9": "_illPolicySource"
         },
         "itemElements": {
           "b": "itemId",
@@ -72,7 +74,8 @@ Net::Z3950::FOLIO::Config - configuration file for the FOLIO Z39.50 gateway
       "xmlElementSets": {
         "testmarc": "xslt/folio2marcxml.xsl",
         "testopac": "xslt/folio2opac.xsl"
-      }
+      },
+      "noMarcFromJson": true
     }
 
 # DESCRIPTION
@@ -321,6 +324,8 @@ be mapped into MARC fields. It contains up to five elements:
     - `_yearCaption`
     - `_accessionNumber`
     - `_copyNumber`
+    - `_illPolicyName`
+    - `_illPolicySource`
     - `_descriptionOfPieces`
     - `_discoverySuppress`
     - `_hrid`
@@ -467,6 +472,10 @@ replace all vowels with asterisks.
 If provided, a mapping of XML element-set names to the names of XSLT 1.0 stylesheets, relative to the location of the top-level configuration file. These stylesheets must be provided as part of the broader configuration. When an XML record is requested in non-standard format (i.e. record-syntax is `xml` and element-set name is not `raw`, `usmarc` or `opac`), the raw XML record is processed using the nominated XSLT stylesheet and the reslt is returned. This facility can be used to provide clients with, for example, MODS records.
 
 **NOTE.** Only XSLT 1.0 is supported: not XSLT 2.0. (There seems to be no Perl module that implements XSLT 2.0.)
+
+## `noMarcFromJson`
+
+When fetching a USMARC record, the Z39.50 server tries to return one from Source Record Storage (SRS). If there is no corresponding MARC record (because the inventory record was created in FOLIO itself), it will construct a MARC record from the FOLIO inventory JSON using the XSLT 1.0 stylesheet specified for the element-set `usmarc`. Turning on `noMarcFromJson` inhibits this behaviour, so that a missing MARC record in SRS is an error.
 
 # CONFIGURATION STACKING
 
