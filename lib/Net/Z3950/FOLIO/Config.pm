@@ -265,7 +265,8 @@ Net::Z3950::FOLIO::Config - configuration file for the FOLIO Z39.50 gateway
     "xmlElementSets": {
       "testmarc": "xslt/folio2marcxml.xsl",
       "testopac": "xslt/folio2opac.xsl"
-    }
+    },
+    "noMarcFromJson": true
   }
 
 =head1 DESCRIPTION
@@ -715,6 +716,10 @@ replace all vowels with asterisks.
 If provided, a mapping of XML element-set names to the names of XSLT 1.0 stylesheets, relative to the location of the top-level configuration file. These stylesheets must be provided as part of the broader configuration. When an XML record is requested in non-standard format (i.e. record-syntax is C<xml> and element-set name is not C<raw>, C<usmarc> or C<opac>), the raw XML record is processed using the nominated XSLT stylesheet and the reslt is returned. This facility can be used to provide clients with, for example, MODS records.
 
 B<NOTE.> Only XSLT 1.0 is supported: not XSLT 2.0. (There seems to be no Perl module that implements XSLT 2.0.)
+
+=head2 C<noMarcFromJson>
+
+When fetching a USMARC record, the Z39.50 server tries to return one from Source Record Storage (SRS). If there is no corresponding MARC record (because the inventory record was created in FOLIO itself), it will construct a MARC record from the FOLIO inventory JSON using the XSLT 1.0 stylesheet specified for the element-set C<usmarc>. Turning on C<noMarcFromJson> inhibits this behaviour, so that a missing MARC record in SRS is an error.
 
 
 =head1 CONFIGURATION STACKING

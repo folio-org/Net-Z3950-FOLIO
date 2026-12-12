@@ -9,6 +9,7 @@ use XML::Simple;
 use Net::Z3950::FOLIO::HoldingsRecords qw(makeHoldingsRecords);
 use Net::Z3950::FOLIO::MARCHoldings qw(insertMARCHoldings);
 use Net::Z3950::FOLIO::PostProcess::MARC qw(postProcessMARCRecord);
+use Net::Z3950::FOLIO::TransformXML qw(transformXMLRecord);
 
 
 sub new {
@@ -91,6 +92,10 @@ sub marcRecord {
 	    $rec->{marc} = $marcRecords[$i];
 	}
 
+	if (!defined $this->{marc} && !$session->{cfg}->{noMarcFromJson}) {
+	    $this->{marc} = $this->marcFromJson();
+	}
+
 	$marc = $this->{marc};
 	Net::Z3950::FOLIO::_throw(1, "missing MARC record", undef, 1) if !defined $marc;
     }
@@ -105,6 +110,19 @@ sub marcRecord {
     return $marc;
 }
 
+
+sub marcFromJson {
+    my $this = shift();
+    my $cfg = $this->{rs}->session()->{cfg};
+
+    my $res = transformXMLRecord($cfg, $this, 'usmarc');
+    Net::Z3950::FOLIO::_throw(25, 'No "usmarc" transformation configured') if !$res;
+
+    # MARC::File::XML, loaded by Net::Z3950::FOLIO, provides new_from_xml()
+    my $marc = eval { MARC::Record->new_from_xml($res, 'UTF-8', 'USMARC') };
+    Net::Z3950::FOLIO::_throw(1, "can't parse MARCXML generated from JSON: $@", undef, 1) if !$marc;
+    return $marc;
+}
 
 # ----------------------------------------------------------------------------
 

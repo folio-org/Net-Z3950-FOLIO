@@ -1,10 +1,29 @@
 {
   "okapi": {
-    "url": "https://folio-snapshot-okapi.dev.folio.org",
+    "url": "https://folio-etesting-snapshot-kong.ci.folio.org",
     "tenant": "diku"
   },
+  "noMarcFromJson": false,
   "login": {
     "username": "${OKAPI_USER-diku_admin}",
     "password": "${OKAPI_SNAPSHOT_PASSWORD}"
+  },
+  "xmlElementSets": {
+    "usmarc": "xslt/folio2usmarc.xsl"
+  },
+  "marcHoldings": {
+    "fieldPerItem": true,
+    "field": "852",
+    "indicators": [" "," "],
+    "holdingsElements": {
+      "8": "_illPolicyName",
+      "9": "_illPolicySource"
+    },
+    "itemElements": {
+      "d": "_permanentLocation",
+      "b": "itemId",
+      "k": "_callNumberPrefix",
+      "r": "availableNow"
+    }
   }
 }
