@@ -1,0 +1,35 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:classification authority="ce176ace-a53e-4b4d-aa89-725ed7b2edac" displayLabel="LCC" authorityURI="http://id.loc.gov/vocabulary/classSchemes/lcc">QA76.73.P22</mods:classification>
+<mods:name>
+<mods:displayForm>Legacy, Lorna</mods:displayForm>
+</mods:name>
+<mods:identifier type="8261054f-be78-422d-bd51-4ed9f33c3422" displayLabel="ISBN" typeURI="http://id.loc.gov/vocabulary/identifiers/isbn">0-19-852663-6</mods:identifier>
+<mods:genre>text</mods:genre>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">eng</mods:languageTerm>
+</mods:language>
+<mods:note>Old-style note without type.</mods:note>
+<mods:originInfo>
+<mods:place>
+<mods:placeTerm type="text">Oxford</mods:placeTerm>
+</mods:place>
+<mods:publisher>Clarendon Press</mods:publisher>
+<mods:dateIssued keyDate="yes">c1990</mods:dateIssued>
+</mods:originInfo>
+<mods:subject>
+<mods:topic/>
+</mods:subject>
+<mods:subject>
+<mods:topic/>
+</mods:subject>
+<mods:titleInfo>
+<mods:title>Record in the older inventory-storage shape</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601"/>
+<mods:recordChangeDate encoding="iso8601"/>
+<mods:recordIdentifier source="MARC">in00000000003</mods:recordIdentifier>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000003</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000003</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>

@@ -1,0 +1,20 @@
+{
+  "id": "00000000-0000-4000-8000-000000000007",
+  "hrid": "in00000000007",
+  "source": "LINKED_DATA",
+  "title": "Record whose reference-data IDs are not known to any stylesheet",
+  "identifiers": [
+    { "identifierTypeId": "ffffffff-ffff-4fff-8fff-ffffffffffff", "value": "local-id-0001" },
+    { "identifierTypeId": "ffffffff-ffff-4fff-8fff-fffffffffffe", "value": "local-id-0002" }
+  ],
+  "classifications": [
+    { "classificationNumber": "XYZ 123", "classificationTypeId": "ffffffff-ffff-4fff-8fff-ffffffffffff" }
+  ],
+  "instanceTypeId": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+  "instanceFormatIds": [ "ffffffff-ffff-4fff-8fff-ffffffffffff" ],
+  "modeOfIssuanceId": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+  "contributors": [
+    { "name": "Unknown, Contributor", "contributorTypeId": "ffffffff-ffff-4fff-8fff-ffffffffffff", "primary": true }
+  ],
+  "languages": [ "xxx" ]
+}

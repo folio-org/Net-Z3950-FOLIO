@@ -1,0 +1,45 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:name>
+<mods:displayForm>Dvořák, Antonín</mods:displayForm>
+</mods:name>
+<mods:name>
+<mods:displayForm>Søren Kierkegaard</mods:displayForm>
+</mods:name>
+<mods:name>
+<mods:displayForm>李白</mods:displayForm>
+</mods:name>
+<mods:identifier type="8261054f-be78-422d-bd51-4ed9f33c3422" displayLabel="ISBN" typeURI="http://id.loc.gov/vocabulary/identifiers/isbn">978-3-16-148410-0 (pbk. : €20)</mods:identifier>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">ger</mods:languageTerm>
+</mods:language>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">jpn</mods:languageTerm>
+</mods:language>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">heb</mods:languageTerm>
+</mods:language>
+<mods:note>Contains &lt;markup&gt; that must be escaped &amp; preserved.</mods:note>
+<mods:originInfo>
+<mods:place>
+<mods:placeTerm type="text">Zürich</mods:placeTerm>
+</mods:place>
+<mods:publisher>Verlag für Sonderzeichen &amp; Söhne</mods:publisher>
+<mods:dateIssued keyDate="yes">2025</mods:dateIssued>
+</mods:originInfo>
+<mods:subject>
+<mods:topic>Diacritics -- Ã, Ç, Ğ, Ł, Ñ, Ø</mods:topic>
+</mods:subject>
+<mods:subject>
+<mods:topic>Mathematics -- ∑, ∞, ≤, ≠</mods:topic>
+</mods:subject>
+<mods:titleInfo>
+<mods:title>Ampersands &amp; angle &lt;brackets&gt; &amp; &quot;quotes&quot; &amp; 'apostrophes': Ünïcödé façade — 東京 — עברית</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601"/>
+<mods:recordChangeDate encoding="iso8601"/>
+<mods:recordIdentifier source="FOLIO">in00000000004</mods:recordIdentifier>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000004</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000004</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>

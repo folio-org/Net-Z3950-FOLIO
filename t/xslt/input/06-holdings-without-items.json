@@ -1,0 +1,45 @@
+{
+  "id": "00000000-0000-4000-8000-000000000006",
+  "hrid": "in00000000006",
+  "source": "FOLIO",
+  "title": "Serial held in two places, with no item records",
+  "modeOfIssuanceId": "068b5344-e2a6-40df-9186-1829e13cd344",
+  "identifiers": [
+    { "identifierTypeId": "913300b2-03ed-469a-8179-c1092c991227", "value": "1234-5679" }
+  ],
+  "publication": [
+    { "place": "London", "publisher": "Periodical Publishers Ltd", "dateOfPublication": "1950-", "role": null }
+  ],
+  "holdingsRecords2": [
+    {
+      "id": "00000000-0000-4000-8000-000000000106",
+      "hrid": "ho00000000006",
+      "callNumber": "PN4700 .P47",
+      "callNumberPrefix": null,
+      "callNumberSuffix": "Current issues",
+      "illPolicy": { "id": "b0f97013-87f5-4bab-87f2-ac4a5191b489", "name": "Will not lend", "source": "folio" },
+      "notes": [],
+      "permanentLocation": {
+        "id": "fcd64ce1-6995-48f0-840e-89ffa2288371",
+        "name": "Periodicals Room",
+        "institution": { "name": "Example University" },
+        "library": { "name": "Main Library" }
+      },
+      "bareHoldingsItems": []
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000107",
+      "hrid": "ho00000000007",
+      "callNumber": "PN4700 .P47",
+      "callNumberPrefix": "Storage",
+      "callNumberSuffix": null,
+      "illPolicy": null,
+      "permanentLocation": {
+        "id": "53cf956f-c1df-410b-8bea-27f712cca7c0",
+        "name": "Off-site Storage",
+        "institution": { "name": "Example University" },
+        "library": { "name": "Annex" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<srw_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:srw_dc="info:srw/schema/1/dc-schema" xsi:schemaLocation="info:srw/schema/1/dc-schema http://www.loc.gov/standards/sru/recordSchemas/dc-schema.xsd">
+<dc:identifier>ISSN: 1234-5679</dc:identifier>
+<dc:date>1950-</dc:date>
+<dc:publisher>Periodical Publishers Ltd</dc:publisher>
+<dc:title>Serial held in two places, with no item records</dc:title>
+</srw_dc:dc>

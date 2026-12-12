@@ -1,0 +1,32 @@
+{
+  "id": "00000000-0000-4000-8000-000000000005",
+  "hrid": "in00000000005",
+  "source": null,
+  "title": "Record full of nulls and empty lists",
+  "alternativeTitles": [],
+  "editions": [],
+  "identifiers": [],
+  "contributors": [
+    { "name": "Nobody, Primary", "primary": null },
+    { "name": null, "primary": false }
+  ],
+  "publication": [
+    { "place": null, "publisher": null, "dateOfPublication": null, "role": null }
+  ],
+  "physicalDescriptions": [],
+  "instanceTypeId": null,
+  "instanceFormatIds": [],
+  "modeOfIssuanceId": null,
+  "languages": [],
+  "classifications": [],
+  "series": [],
+  "subjects": [],
+  "notes": [ { "note": null, "staffOnly": null } ],
+  "electronicAccess": [
+    { "uri": null, "linkText": null, "publicNote": null, "materialsSpecification": null, "relationshipId": null }
+  ],
+  "metadata": null,
+  "discoverySuppress": null,
+  "staffSuppress": null,
+  "holdingsRecords2": []
+}

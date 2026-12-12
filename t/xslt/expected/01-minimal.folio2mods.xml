@@ -1,0 +1,11 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:titleInfo>
+<mods:title>A minimal record</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601"/>
+<mods:recordChangeDate encoding="iso8601"/>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000001</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000001</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>

@@ -1,0 +1,21 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:name>
+<mods:displayForm>Nobody, Primary</mods:displayForm>
+</mods:name>
+<mods:name>
+<mods:displayForm/>
+</mods:name>
+<mods:originInfo>
+<mods:publisher/>
+<mods:dateIssued keyDate="yes"/>
+</mods:originInfo>
+<mods:titleInfo>
+<mods:title>Record full of nulls and empty lists</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601"/>
+<mods:recordChangeDate encoding="iso8601"/>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000005</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000005</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>

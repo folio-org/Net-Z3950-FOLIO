@@ -1,0 +1,21 @@
+<record>
+<leader>00000nam a22000003  4500</leader>
+<controlfield tag="001">in00000000006</controlfield>
+<datafield tag="022" ind1=" " ind2=" ">
+<subfield code="a">1234-5679</subfield>
+</datafield>
+<datafield tag="245" ind1="0" ind2="0">
+<subfield code="a">Serial held in two places, with no item records</subfield>
+</datafield>
+<datafield tag="264" ind1=" " ind2="1">
+<subfield code="a">London</subfield>
+<subfield code="b">Periodical Publishers Ltd</subfield>
+<subfield code="c">1950-</subfield>
+</datafield>
+<datafield tag="883" ind1="0" ind2=" ">
+<subfield code="a">Generated from FOLIO inventory instance by Net::Z3950::FOLIO</subfield>
+</datafield>
+<datafield tag="999" ind1="f" ind2="f">
+<subfield code="i">00000000-0000-4000-8000-000000000006</subfield>
+</datafield>
+</record>

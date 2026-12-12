@@ -1,0 +1,116 @@
+{
+  "id": "00000000-0000-4000-8000-000000000002",
+  "hrid": "in00000000002",
+  "source": "FOLIO",
+  "title": "The complete atlas of everything",
+  "indexTitle": "Complete atlas of everything",
+  "alternativeTitles": [
+    { "alternativeTitle": "Atlas of everything", "alternativeTitleTypeId": "2ca8538d-a2fd-4e60-b967-1cb220101e22" }
+  ],
+  "editions": [ "3rd edition" ],
+  "identifiers": [
+    { "identifierTypeId": "c858e4f2-2b6b-4385-842b-60732ee14abb", "value": "2019012345" },
+    { "identifierTypeId": "8261054f-be78-422d-bd51-4ed9f33c3422", "value": "9780306406157" },
+    { "identifierTypeId": "913300b2-03ed-469a-8179-c1092c991227", "value": "0317-8471" },
+    { "identifierTypeId": "ebfd00b6-61d3-4d87-a6d8-810c941176d5", "value": "9790060115615" },
+    { "identifierTypeId": "39554f54-d0bb-4f0a-89a4-e422f6136316", "value": "10.1000/182" },
+    { "identifierTypeId": "439bfbae-75bc-4f74-9fc7-b2a2d47ce3ef", "value": "(OCoLC)987654321" },
+    { "identifierTypeId": "eb7b2717-f149-4fec-81a3-deefb8f5ee6b", "value": "urn:nbn:de:hebis:77-123" },
+    { "identifierTypeId": "216b156b-215e-4839-a53e-ade35cb5702a", "value": "20.500.12345/678" }
+  ],
+  "contributors": [
+    { "name": "Mercator, Gerardus", "contributorNameTypeId": "2b94c631-fca9-4892-a730-03ee529ffe2a", "contributorTypeId": null, "contributorTypeText": "author", "primary": true },
+    { "name": "Ortelius, Abraham", "contributorNameTypeId": "2b94c631-fca9-4892-a730-03ee529ffe2a", "contributorTypeId": null, "contributorTypeText": "editor", "primary": false }
+  ],
+  "publication": [
+    { "place": "Antwerp", "publisher": "Plantin Press", "dateOfPublication": "1570", "role": "Publication" }
+  ],
+  "physicalDescriptions": [ "1 atlas (250 pages) : color maps ; 45 cm" ],
+  "instanceTypeId": "526aa04d-9289-4511-8866-349299592c18",
+  "instanceFormatIds": [ "5642320a-2ab9-475c-8ca2-4af7551cf296" ],
+  "modeOfIssuanceId": "9d18a02f-5897-4c31-9106-c9abb5c7ae8b",
+  "languages": [ "eng", "lat" ],
+  "classifications": [
+    { "classificationNumber": "G1019 .M47 1570", "classificationTypeId": "ce176ace-a53e-4b4d-aa89-725ed7b2edac" },
+    { "classificationNumber": "912", "classificationTypeId": "42471af9-7d25-4f3a-bf78-60d29dcf463b" }
+  ],
+  "series": [ { "value": "Great atlases of the world ; v. 1", "authorityId": null } ],
+  "subjects": [
+    { "value": "World maps", "authorityId": null, "sourceId": null, "typeId": null },
+    { "value": "Cartography -- History", "authorityId": null, "sourceId": null, "typeId": null }
+  ],
+  "notes": [
+    { "note": "Includes index.", "staffOnly": false, "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c" },
+    { "note": "Bought at auction.", "staffOnly": true, "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c" }
+  ],
+  "electronicAccess": [
+    { "uri": "https://example.com/atlas", "linkText": "Digitized version", "publicNote": "Open access", "materialsSpecification": null, "relationshipId": "f5d0068e-6272-458e-8a81-b85e7b9a14aa" }
+  ],
+  "metadata": {
+    "createdDate": "2024-01-15T10:00:00.000+00:00",
+    "createdByUserId": "00000000-0000-4000-8000-0000000000aa",
+    "updatedDate": "2025-06-30T12:34:56.000+00:00",
+    "updatedByUserId": "00000000-0000-4000-8000-0000000000aa"
+  },
+  "discoverySuppress": false,
+  "staffSuppress": false,
+  "holdingsRecords2": [
+    {
+      "id": "00000000-0000-4000-8000-000000000102",
+      "hrid": "ho00000000002",
+      "callNumber": "G1019 .M47 1570",
+      "callNumberPrefix": "Folio",
+      "callNumberSuffix": "c.1",
+      "copyNumber": "1",
+      "discoverySuppress": false,
+      "illPolicy": { "id": "46970b40-918e-47a4-a45d-b1677a2d3d46", "name": "Will lend", "source": "folio" },
+      "notes": [
+        { "note": "Fragile: handle with care", "staffOnly": false, "holdingsNoteType": { "id": "b160f13a-ddba-4053-b9c4-60ec5ea45d56", "name": "Note", "source": "folio" } }
+      ],
+      "permanentLocation": {
+        "id": "fcd64ce1-6995-48f0-840e-89ffa2288371",
+        "code": "MAIN",
+        "name": "Main Library Stacks",
+        "discoveryDisplayName": "Main Library",
+        "institution": { "id": "40ee00ca-a518-4b49-be01-0638d0a4ac57", "code": "UNI", "name": "Example University" },
+        "campus": { "id": "62cf76b7-cca5-4d33-9217-edf42ce1a848", "code": "C", "name": "City Campus" },
+        "library": { "id": "5d78803e-ca04-4b4a-aeae-2c63b924518b", "code": "ML", "name": "Main Library" }
+      },
+      "bareHoldingsItems": [
+        {
+          "id": "00000000-0000-4000-8000-000000000202",
+          "hrid": "it00000000002",
+          "barcode": "39000000000002",
+          "copyNumber": "1",
+          "chronology": "1570",
+          "enumeration": "v.1",
+          "volume": "1",
+          "yearCaption": [ "1570" ],
+          "discoverySuppress": false,
+          "status": { "name": "Available" },
+          "materialType": { "id": "1a54b431-2e4f-452d-9cae-9cee66c9a892", "name": "book" },
+          "permanentLocation": {
+            "id": "fcd64ce1-6995-48f0-840e-89ffa2288371",
+            "code": "MAIN",
+            "name": "Main Library Stacks",
+            "institution": { "id": "40ee00ca-a518-4b49-be01-0638d0a4ac57", "code": "UNI", "name": "Example University" },
+            "library": { "id": "5d78803e-ca04-4b4a-aeae-2c63b924518b", "code": "ML", "name": "Main Library" }
+          },
+          "effectiveCallNumberComponents": { "callNumber": "G1019 .M47 1570", "prefix": "Folio", "suffix": "c.1", "typeId": "95467209-6d7b-468b-94df-0f5d7ad2747d" }
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000000203",
+          "hrid": "it00000000003",
+          "barcode": "39000000000003",
+          "copyNumber": "2",
+          "chronology": null,
+          "enumeration": "v.2",
+          "discoverySuppress": true,
+          "status": { "name": "Checked out" },
+          "materialType": { "id": "1a54b431-2e4f-452d-9cae-9cee66c9a892", "name": "book" },
+          "effectiveCallNumberComponents": { "callNumber": "G1019 .M47 1570", "prefix": null, "suffix": "c.2", "typeId": "95467209-6d7b-468b-94df-0f5d7ad2747d" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:location>
+<mods:physicalLocation>Example University, Main Library</mods:physicalLocation>
+<mods:shelfLocator>PN4700 .P47 Current issues</mods:shelfLocator>
+<mods:holdingExternal>
+<identifier type="hrid">ho00000000006</identifier>
+</mods:holdingExternal>
+</mods:location>
+<mods:location>
+<mods:physicalLocation>Example University, Annex</mods:physicalLocation>
+<mods:shelfLocator>Storage PN4700 .P47</mods:shelfLocator>
+<mods:holdingExternal>
+<identifier type="hrid">ho00000000007</identifier>
+</mods:holdingExternal>
+</mods:location>
+<mods:identifier type="913300b2-03ed-469a-8179-c1092c991227" displayLabel="ISSN" typeURI="http://id.loc.gov/vocabulary/identifiers/issn">1234-5679</mods:identifier>
+<mods:originInfo>
+<mods:place>
+<mods:placeTerm type="text">London</mods:placeTerm>
+</mods:place>
+<mods:publisher>Periodical Publishers Ltd</mods:publisher>
+<mods:dateIssued keyDate="yes">1950-</mods:dateIssued>
+</mods:originInfo>
+<mods:titleInfo>
+<mods:title>Serial held in two places, with no item records</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601"/>
+<mods:recordChangeDate encoding="iso8601"/>
+<mods:recordIdentifier source="FOLIO">in00000000006</mods:recordIdentifier>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000006</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000006</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>

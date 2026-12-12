@@ -1,0 +1,81 @@
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+<mods:classification authority="ce176ace-a53e-4b4d-aa89-725ed7b2edac" displayLabel="LCC" authorityURI="http://id.loc.gov/vocabulary/classSchemes/lcc">G1019 .M47 1570</mods:classification>
+<mods:classification authority="42471af9-7d25-4f3a-bf78-60d29dcf463b" displayLabel="DDC" authorityURI="http://id.loc.gov/vocabulary/classSchemes/ddc">912</mods:classification>
+<mods:name>
+<mods:displayForm>Mercator, Gerardus</mods:displayForm>
+</mods:name>
+<mods:name>
+<mods:displayForm>Ortelius, Abraham</mods:displayForm>
+</mods:name>
+<mods:location>
+<mods:physicalLocation>Example University, Main Library</mods:physicalLocation>
+<mods:holdingSimple>
+<mods:copyInformation>
+<mods:form>book</mods:form>
+<mods:subLocation>Main Library Stacks</mods:subLocation>
+<mods:shelfLocator>Folio G1019 .M47 1570 c.1</mods:shelfLocator>
+<mods:note>Fragile: handle with care</mods:note>
+<mods:enumerationAndChronology unitType="1">1570</mods:enumerationAndChronology>
+<mods:itemIdentifier type="barcode">39000000000002</mods:itemIdentifier>
+<mods:itemIdentifier type="copyNumber">1</mods:itemIdentifier>
+<mods:itemIdentifier type="hrid">it00000000002</mods:itemIdentifier>
+<mods:itemIdentifier type="uuid">00000000-0000-4000-8000-000000000202</mods:itemIdentifier>
+</mods:copyInformation>
+<mods:copyInformation>
+<mods:form>book</mods:form>
+<mods:subLocation>Main Library Stacks</mods:subLocation>
+<mods:shelfLocator>G1019 .M47 1570 c.2</mods:shelfLocator>
+<mods:note>Fragile: handle with care</mods:note>
+<mods:itemIdentifier type="barcode">39000000000003</mods:itemIdentifier>
+<mods:itemIdentifier type="copyNumber">2</mods:itemIdentifier>
+<mods:itemIdentifier type="hrid">it00000000003</mods:itemIdentifier>
+<mods:itemIdentifier type="uuid">00000000-0000-4000-8000-000000000203</mods:itemIdentifier>
+</mods:copyInformation>
+</mods:holdingSimple>
+<mods:holdingExternal>
+<identifier type="hrid">ho00000000002</identifier>
+</mods:holdingExternal>
+</mods:location>
+<mods:identifier type="c858e4f2-2b6b-4385-842b-60732ee14abb">2019012345</mods:identifier>
+<mods:identifier type="8261054f-be78-422d-bd51-4ed9f33c3422" displayLabel="ISBN" typeURI="http://id.loc.gov/vocabulary/identifiers/isbn">9780306406157</mods:identifier>
+<mods:identifier type="913300b2-03ed-469a-8179-c1092c991227" displayLabel="ISSN" typeURI="http://id.loc.gov/vocabulary/identifiers/issn">0317-8471</mods:identifier>
+<mods:identifier type="ebfd00b6-61d3-4d87-a6d8-810c941176d5" displayLabel="ISMN" typeURI="http://id.loc.gov/vocabulary/identifiers/ismm">9790060115615</mods:identifier>
+<mods:identifier type="39554f54-d0bb-4f0a-89a4-e422f6136316" displayLabel="DOI" typeURI="http://id.loc.gov/vocabulary/identifiers/doi">10.1000/182</mods:identifier>
+<mods:identifier type="439bfbae-75bc-4f74-9fc7-b2a2d47ce3ef">(OCoLC)987654321</mods:identifier>
+<mods:identifier type="eb7b2717-f149-4fec-81a3-deefb8f5ee6b" displayLabel="URN" typeURI="http://id.loc.gov/vocabulary/identifiers/urn">urn:nbn:de:hebis:77-123</mods:identifier>
+<mods:identifier type="216b156b-215e-4839-a53e-ade35cb5702a" displayLabel="Handle" typeURI="http://id.loc.gov/vocabulary/identifiers/hdl">20.500.12345/678</mods:identifier>
+<mods:physicalDescription>
+<mods:form>audio -- audio cartridge</mods:form>
+</mods:physicalDescription>
+<mods:genre>cartographic image</mods:genre>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">eng</mods:languageTerm>
+</mods:language>
+<mods:language>
+<mods:languageTerm type="code" authority="iso639-2b">lat</mods:languageTerm>
+</mods:language>
+<mods:note>Includes index.</mods:note>
+<mods:originInfo>
+<mods:place>
+<mods:placeTerm type="text">Antwerp</mods:placeTerm>
+</mods:place>
+<mods:publisher>Plantin Press</mods:publisher>
+<mods:dateIssued keyDate="yes">1570</mods:dateIssued>
+</mods:originInfo>
+<mods:subject>
+<mods:topic>World maps</mods:topic>
+</mods:subject>
+<mods:subject>
+<mods:topic>Cartography -- History</mods:topic>
+</mods:subject>
+<mods:titleInfo>
+<mods:title>The complete atlas of everything</mods:title>
+</mods:titleInfo>
+<mods:recordInfo>
+<mods:recordCreationDate encoding="iso8601">2024-01-15T10:00:00.000+00:00</mods:recordCreationDate>
+<mods:recordChangeDate encoding="iso8601">2025-06-30T12:34:56.000+00:00</mods:recordChangeDate>
+<mods:recordIdentifier source="FOLIO">in00000000002</mods:recordIdentifier>
+<mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000002</mods:recordIdentifier>
+<mods:recordIdentifier source="hrid">in00000000002</mods:recordIdentifier>
+</mods:recordInfo>
+</mods:mods>
