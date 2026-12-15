@@ -9,11 +9,11 @@
   },
   "marcHoldings": {
     "fieldPerItem": true,
-    "field": "852",
+    "field": "952",
     "indicators": [" "," "],
     "holdingsElements": {
-      "8": "_illPolicyName",
-      "9": "_illPolicySource"
+      "i": "_illPolicyName",
+      "s": "_illPolicySource"
     },
     "itemElements": {
       "d": "_permanentLocation",
