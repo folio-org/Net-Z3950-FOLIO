@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<record xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/MARC21/slim" xsi:schemaLocation="http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
+  <leader>      am a21     3##4500</leader>
+  <controlfield tag="001">in00000000008</controlfield>
+  <datafield tag="245" ind1="0" ind2="0">
+    <subfield code="a">Proceedings of the annual conference</subfield>
+  </datafield>
+</record>

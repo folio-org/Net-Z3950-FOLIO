@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<srw_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:srw_dc="info:srw/schema/1/dc-schema" xsi:schemaLocation="info:srw/schema/1/dc-schema http://www.loc.gov/standards/sru/recordSchemas/dc-schema.xsd">
+  <dc:identifier>OCLC: ocm08149333 </dc:identifier>
+  <dc:identifier>  2002239117</dc:identifier>
+  <dc:format>unmediated -- volume</dc:format>
+  <dc:format>text</dc:format>
+  <dc:language>eng</dc:language>
+  <dc:date>1969-</dc:date>
+  <dc:publisher>Dept. of Public Instruction</dc:publisher>
+  <dc:subject>Wisconsin. Department of Public Instruction</dc:subject>
+  <dc:subject>Education--Wisconsin</dc:subject>
+  <dc:subject>Statistics</dc:subject>
+  <dc:subject>Periodicals</dc:subject>
+  <dc:title>Biennial report of the Superintendent of Public Instruction of the State of Wisconsin</dc:title>
+</srw_dc:dc>

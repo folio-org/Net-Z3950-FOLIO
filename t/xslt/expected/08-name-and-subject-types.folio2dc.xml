@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<srw_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:srw_dc="info:srw/schema/1/dc-schema" xsi:schemaLocation="info:srw/schema/1/dc-schema http://www.loc.gov/standards/sru/recordSchemas/dc-schema.xsd">
+  <dc:contributor>International Cataloging Society</dc:contributor>
+  <dc:contributor>Cataloging Conference (2025 : Stanford, Calif.)</dc:contributor>
+  <dc:contributor>Smith, Pat</dc:contributor>
+  <dc:contributor>Some Publisher</dc:contributor>
+  <dc:subject>Cataloging -- Congresses</dc:subject>
+  <dc:subject>Libraries</dc:subject>
+  <dc:subject>Metadata</dc:subject>
+  <dc:subject>Information science</dc:subject>
+  <dc:subject>Stanford (Calif.)</dc:subject>
+  <dc:subject>Conference papers and proceedings</dc:subject>
+  <dc:title>Proceedings of the annual conference</dc:title>
+</srw_dc:dc>

@@ -5,9 +5,6 @@
   <datafield tag="245" ind1="0" ind2="0">
     <subfield code="a">Record full of nulls and empty lists</subfield>
   </datafield>
-  <datafield tag="500" ind1=" " ind2=" ">
-    <subfield code="a"/>
-  </datafield>
   <datafield tag="700" ind1="1" ind2=" ">
     <subfield code="a">Nobody, Primary</subfield>
   </datafield>

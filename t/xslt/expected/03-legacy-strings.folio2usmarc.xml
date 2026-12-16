@@ -5,6 +5,12 @@
   <datafield tag="020" ind1=" " ind2=" ">
     <subfield code="a">0-19-852663-6</subfield>
   </datafield>
+  <datafield tag="041" ind1="0" ind2=" ">
+    <subfield code="a">eng</subfield>
+  </datafield>
+  <datafield tag="050" ind1=" " ind2="4">
+    <subfield code="a">QA76.73.P22</subfield>
+  </datafield>
   <datafield tag="100" ind1="1" ind2=" ">
     <subfield code="a">Legacy, Lorna</subfield>
   </datafield>
@@ -21,6 +27,11 @@
     <subfield code="a">Oxford</subfield>
     <subfield code="b">Clarendon Press</subfield>
     <subfield code="c">c1990</subfield>
+  </datafield>
+  <datafield tag="336" ind1=" " ind2=" ">
+    <subfield code="a">text</subfield>
+    <subfield code="b">txt</subfield>
+    <subfield code="2">rdacontent</subfield>
   </datafield>
   <datafield tag="490" ind1="0" ind2=" ">
     <subfield code="a">Plain-string series ; no. 7</subfield>

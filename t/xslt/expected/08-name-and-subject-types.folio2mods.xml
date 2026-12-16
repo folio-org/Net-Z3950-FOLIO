@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <mods:name>
+    <mods:displayForm>International Cataloging Society</mods:displayForm>
+  </mods:name>
+  <mods:name>
+    <mods:displayForm>Cataloging Conference (2025 : Stanford, Calif.)</mods:displayForm>
+  </mods:name>
+  <mods:name>
+    <mods:displayForm>Smith, Pat</mods:displayForm>
+  </mods:name>
+  <mods:name>
+    <mods:displayForm>Some Publisher</mods:displayForm>
+  </mods:name>
+  <mods:subject>
+    <mods:topic>Cataloging -- Congresses</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Libraries</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Metadata</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Information science</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Stanford (Calif.)</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Conference papers and proceedings</mods:topic>
+  </mods:subject>
+  <mods:titleInfo>
+    <mods:title>Proceedings of the annual conference</mods:title>
+  </mods:titleInfo>
+  <mods:recordInfo>
+    <mods:recordCreationDate encoding="iso8601"/>
+    <mods:recordChangeDate encoding="iso8601"/>
+    <mods:recordIdentifier source="FOLIO">in00000000008</mods:recordIdentifier>
+    <mods:recordIdentifier source="uuid">00000000-0000-4000-8000-000000000008</mods:recordIdentifier>
+    <mods:recordIdentifier source="hrid">in00000000008</mods:recordIdentifier>
+  </mods:recordInfo>
+</mods:mods>

@@ -1,0 +1,146 @@
+{
+  "id": "20e971ea-f58c-58aa-8f53-9f32e3b0ef9a",
+  "_version": 1,
+  "hrid": "in00001199329",
+  "sourceUri": "https://dev.bcld.info/instances/566b5024-850e-4bce-811d-46218e929d42",
+  "source": "BIBFRAME",
+  "title": "Biennial report of the Superintendent of Public Instruction of the State of Wisconsin",
+  "alternativeTitles": [
+    {
+      "alternativeTitleTypeId": "35bbe7f2-1a49-11ed-861d-0242ac120002",
+      "alternativeTitle": "Report for the biennium"
+    },
+    {
+      "alternativeTitleTypeId": "35bbe7f2-1a49-11ed-861d-0242ac120002",
+      "alternativeTitle": "Biennial report"
+    },
+    {
+      "alternativeTitleTypeId": "35bbe7f2-1a49-11ed-861d-0242ac120002",
+      "alternativeTitle": "Biennial report of the State of Wisconsin Department of Public Instruction"
+    }
+  ],
+  "editions": [],
+  "series": [
+    {
+      "value": "Bulletin (Wisconsin. Department of Public Instruction)"
+    },
+    {
+      "value": "Bulletin / Wisconsin Department of Public Instruction"
+    },
+    {
+      "value": "Bulletin (Wisconsin. Dept. of Public Instruction)"
+    },
+    {
+      "value": "Bulletin"
+    }
+  ],
+  "identifiers": [
+    {
+      "value": "ocm08149333 ",
+      "identifierTypeId": "439bfbae-75bc-4f74-9fc7-b2a2d47ce3ef"
+    },
+    {
+      "value": "  2002239117",
+      "identifierTypeId": "c858e4f2-2b6b-4385-842b-60732ee14abb"
+    }
+  ],
+  "contributors": [],
+  "subjects": [
+    {
+      "value": "Wisconsin. Department of Public Instruction",
+      "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7"
+    },
+    {
+      "value": "Education--Wisconsin",
+      "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7"
+    },
+    {
+      "value": "Statistics",
+      "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff511"
+    },
+    {
+      "value": "Periodicals",
+      "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff511"
+    }
+  ],
+  "classifications": [
+    {
+      "classificationNumber": "L216",
+      "classificationTypeId": "ce176ace-a53e-4b4d-aa89-725ed7b2edac"
+    }
+  ],
+  "publication": [
+    {
+      "publisher": "Dept. of Public Instruction",
+      "place": "Madison, Wis",
+      "dateOfPublication": "1969-",
+      "role": "Publication"
+    }
+  ],
+  "publicationFrequency": [
+    "Biennial"
+  ],
+  "publicationRange": [
+    "1967/1969 -"
+  ],
+  "electronicAccess": [],
+  "instanceTypeId": "6312d172-f0cf-40f6-b27d-9fa8feaf332f",
+  "instanceFormatIds": [
+    "8d511d33-5e85-4c5d-9bce-6e3c9cd0c324"
+  ],
+  "instanceFormats": [],
+  "physicalDescriptions": [
+    "volumes, 28 cm"
+  ],
+  "languages": [
+    "eng"
+  ],
+  "notes": [
+    {
+      "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c",
+      "note": "Also issued on microfilm by the State Historical Society of Wisconsin.",
+      "staffOnly": false
+    },
+    {
+      "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c",
+      "note": "Latest issue consulted: 2005/07.",
+      "staffOnly": false
+    },
+    {
+      "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c",
+      "note": "Report year ends June 30.",
+      "staffOnly": false
+    },
+    {
+      "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c",
+      "note": "illustrations",
+      "staffOnly": false
+    },
+    {
+      "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c",
+      "note": "WI docs. no.: Ed. 1:1969-1971.",
+      "staffOnly": false
+    }
+  ],
+  "administrativeNotes": [],
+  "modeOfIssuanceId": "068b5344-e2a6-40df-9186-1829e13cd344",
+  "catalogedDate": "2025-03-10",
+  "previouslyHeld": false,
+  "staffSuppress": false,
+  "discoverySuppress": false,
+  "deleted": false,
+  "statisticalCodeIds": [],
+  "statusId": "9634a5ab-9228-4703-baf2-4d12ebc77d56",
+  "statusUpdatedDate": "2026-07-01T19:10:23.296+0000",
+  "tags": {
+    "tagList": []
+  },
+  "metadata": {
+    "createdDate": "2026-07-01T19:10:23.296+00:00",
+    "createdByUserId": "58d0aaf6-dcda-4d5e-92da-012e6b7dd766",
+    "updatedDate": "2026-07-01T19:10:23.296+00:00",
+    "updatedByUserId": "58d0aaf6-dcda-4d5e-92da-012e6b7dd766"
+  },
+  "holdingsRecords2": [],
+  "natureOfContentTermIds": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "00000000-0000-4000-8000-000000000009",
+  "hrid": "in00000000009",
+  "source": "BIBFRAME",
+  "sourceUri": "https://example.org/instances/00000000-0000-4000-8000-0000000000b9",
+  "statusId": "9634a5ab-9228-4703-baf2-4d12ebc77d56",
+  "catalogedDate": "2026-12-01",
+  "metadata": {
+    "createdDate": "2026-12-01T10:00:00.000+00:00",
+    "createdByUserId": "00000000-0000-4000-8000-0000000000aa"
+  },
+  "title": "Linked data for libraries : a primer. Part 1, Foundations",
+  "alternativeTitles": [
+    { "alternativeTitleTypeId": "4bb300a4-04c9-414b-bfbc-9c032f74b7b2", "alternativeTitle": "Données liées pour les bibliothèques" },
+    { "alternativeTitleTypeId": "35bbe7f2-1a49-11ed-861d-0242ac120002", "alternativeTitle": "Linked data primer" },
+    { "alternativeTitleTypeId": "ffffffff-ffff-4fff-8fff-ffffffffffff", "alternativeTitle": "LD for libr." }
+  ],
+  "classifications": [
+    { "classificationNumber": "Z666.73.L56", "classificationTypeId": "ce176ace-a53e-4b4d-aa89-725ed7b2edac" },
+    { "classificationNumber": "W 26.55.I4", "classificationTypeId": "a7f4d03f-b0d8-496c-aebf-4e9cdb678200" },
+    { "classificationNumber": "025.042", "classificationTypeId": "42471af9-7d25-4f3a-bf78-60d29dcf463b" }
+  ],
+  "contributors": [
+    { "contributorNameTypeId": "2b94c631-fca9-4892-a730-03ee529ffe2a", "contributorTypeId": "6e09d47d-95e2-4d8a-831b-f777b8ef6d81", "contributorTypeText": "author", "name": "Doe, Jane", "primary": true },
+    { "contributorNameTypeId": "2b94c631-fca9-4892-a730-03ee529ffe2a", "contributorTypeText": "ill.", "name": "Roe, Richard", "primary": false }
+  ],
+  "editions": [ "Second edition" ],
+  "electronicAccess": [ { "uri": "https://example.org/linked-data-primer" } ],
+  "identifiers": [
+    { "identifierTypeId": "8261054f-be78-422d-bd51-4ed9f33c3422", "value": "9780000000002" },
+    { "identifierTypeId": "439bfbae-75bc-4f74-9fc7-b2a2d47ce3ef", "value": "1234567890" },
+    { "identifierTypeId": "c858e4f2-2b6b-4385-842b-60732ee14abb", "value": "2026000001" },
+    { "identifierTypeId": "39554f54-d0bb-4f0a-89a4-e422f6136316", "value": "10.1000/ldprimer" },
+    { "identifierTypeId": "913300b2-03ed-469a-8179-c1092c991227", "value": "1234-5679" },
+    { "identifierTypeId": "5130aed5-1095-4fb6-8f6f-caa3d6cc7aae", "value": "local-0009" }
+  ],
+  "instanceFormatIds": [ "8d511d33-5e85-4c5d-9bce-6e3c9cd0c324", "f5e8210f-7640-459b-a71f-552567f92369" ],
+  "instanceTypeId": "6312d172-f0cf-40f6-b27d-9fa8feaf332f",
+  "languages": [ "eng", "fre" ],
+  "modeOfIssuanceId": "f5cc2ab6-bb92-4cab-b83f-5a3d09261a41",
+  "natureOfContentTermIds": [ "71b43e3a-8cdd-4d22-9751-020f34fb6ef8" ],
+  "notes": [
+    { "instanceNoteTypeId": "10e2e11b-450f-45c8-b09b-0f819999966e", "note": "An introduction to linked data for library staff.", "staffOnly": false },
+    { "instanceNoteTypeId": "6a2533a7-4de2-4e64-8466-074c2fa9308c", "note": "Based on a workshop series.", "staffOnly": false },
+    { "instanceNoteTypeId": "86b6e817-e1bc-42fb-bab0-70e7547de6c1", "note": "Includes bibliographical references and index.", "staffOnly": false },
+    { "instanceNoteTypeId": "7356cde5-ec6b-4961-9cb0-961c48a37af4", "note": "Text in English, with parallel title in French.", "staffOnly": false },
+    { "instanceNoteTypeId": "d548fdff-b71c-4359-8055-f1c008c30f01", "note": "Electronic reproduction.", "staffOnly": false }
+  ],
+  "physicalDescriptions": [ "xii, 300 pages, 24 cm" ],
+  "publication": [ { "role": "Publication", "publisher": "Example Press", "dateOfPublication": "2026", "place": "Palo Alto" } ],
+  "publicationFrequency": [ "Annual" ],
+  "publicationRange": [ "2025 -" ],
+  "series": [ { "value": "Library technology series ; 12" } ],
+  "subjects": [
+    { "value": "Linked data", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7" },
+    { "value": "Libraries -- Data processing", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7" },
+    { "value": "Handbooks and manuals", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff511" }
+  ]
+}

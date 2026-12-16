@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mods:mods xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mods="http://www.loc.gov/mods/v3" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <mods:classification authority="ce176ace-a53e-4b4d-aa89-725ed7b2edac" displayLabel="LCC" authorityURI="http://id.loc.gov/vocabulary/classSchemes/lcc">L216</mods:classification>
+  <mods:identifier type="439bfbae-75bc-4f74-9fc7-b2a2d47ce3ef">ocm08149333 </mods:identifier>
+  <mods:identifier type="c858e4f2-2b6b-4385-842b-60732ee14abb">  2002239117</mods:identifier>
+  <mods:physicalDescription>
+    <mods:form>unmediated -- volume</mods:form>
+  </mods:physicalDescription>
+  <mods:genre>text</mods:genre>
+  <mods:language>
+    <mods:languageTerm type="code" authority="iso639-2b">eng</mods:languageTerm>
+  </mods:language>
+  <mods:note>Also issued on microfilm by the State Historical Society of Wisconsin.</mods:note>
+  <mods:note>Latest issue consulted: 2005/07.</mods:note>
+  <mods:note>Report year ends June 30.</mods:note>
+  <mods:note>illustrations</mods:note>
+  <mods:note>WI docs. no.: Ed. 1:1969-1971.</mods:note>
+  <mods:originInfo>
+    <mods:place>
+      <mods:placeTerm type="text">Madison, Wis</mods:placeTerm>
+    </mods:place>
+    <mods:publisher>Dept. of Public Instruction</mods:publisher>
+    <mods:dateIssued keyDate="yes">1969-</mods:dateIssued>
+    <mods:issuance>serial</mods:issuance>
+  </mods:originInfo>
+  <mods:subject>
+    <mods:topic>Wisconsin. Department of Public Instruction</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Education--Wisconsin</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Statistics</mods:topic>
+  </mods:subject>
+  <mods:subject>
+    <mods:topic>Periodicals</mods:topic>
+  </mods:subject>
+  <mods:titleInfo>
+    <mods:title>Biennial report of the Superintendent of Public Instruction of the State of Wisconsin</mods:title>
+  </mods:titleInfo>
+  <mods:recordInfo>
+    <mods:recordCreationDate encoding="iso8601">2026-07-01T19:10:23.296+00:00</mods:recordCreationDate>
+    <mods:recordChangeDate encoding="iso8601">2026-07-01T19:10:23.296+00:00</mods:recordChangeDate>
+    <mods:recordIdentifier source="BIBFRAME">in00001199329</mods:recordIdentifier>
+    <mods:recordIdentifier source="uuid">20e971ea-f58c-58aa-8f53-9f32e3b0ef9a</mods:recordIdentifier>
+    <mods:recordIdentifier source="hrid">in00001199329</mods:recordIdentifier>
+  </mods:recordInfo>
+</mods:mods>

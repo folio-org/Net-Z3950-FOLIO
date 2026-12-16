@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <record xmlns="http://www.loc.gov/MARC21/slim">
-  <leader>00000nam a22000003  4500</leader>
+  <leader>00000nas a22000003  4500</leader>
   <controlfield tag="001">in00000000006</controlfield>
   <datafield tag="022" ind1=" " ind2=" ">
     <subfield code="a">1234-5679</subfield>

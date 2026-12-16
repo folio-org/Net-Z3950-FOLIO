@@ -5,6 +5,11 @@
   <datafield tag="020" ind1=" " ind2=" ">
     <subfield code="a">978-3-16-148410-0 (pbk. : €20)</subfield>
   </datafield>
+  <datafield tag="041" ind1="0" ind2=" ">
+    <subfield code="a">ger</subfield>
+    <subfield code="a">jpn</subfield>
+    <subfield code="a">heb</subfield>
+  </datafield>
   <datafield tag="100" ind1="1" ind2=" ">
     <subfield code="a">Dvořák, Antonín</subfield>
   </datafield>
