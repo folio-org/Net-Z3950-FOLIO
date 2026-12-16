@@ -11,14 +11,32 @@
   <datafield tag="022" ind1=" " ind2=" ">
     <subfield code="a">0317-8471</subfield>
   </datafield>
+  <datafield tag="024" ind1="7" ind2=" ">
+    <subfield code="a">10.1000/182</subfield>
+    <subfield code="2">doi</subfield>
+  </datafield>
   <datafield tag="035" ind1=" " ind2=" ">
     <subfield code="a">(OCoLC)987654321</subfield>
   </datafield>
+  <datafield tag="041" ind1="0" ind2=" ">
+    <subfield code="a">eng</subfield>
+    <subfield code="a">lat</subfield>
+  </datafield>
+  <datafield tag="050" ind1=" " ind2="4">
+    <subfield code="a">G1019 .M47 1570</subfield>
+  </datafield>
+  <datafield tag="082" ind1="0" ind2="4">
+    <subfield code="a">912</subfield>
+  </datafield>
   <datafield tag="100" ind1="1" ind2=" ">
     <subfield code="a">Mercator, Gerardus</subfield>
+    <subfield code="e">author</subfield>
   </datafield>
   <datafield tag="245" ind1="0" ind2="0">
     <subfield code="a">The complete atlas of everything</subfield>
+  </datafield>
+  <datafield tag="246" ind1="3" ind2=" ">
+    <subfield code="a">Atlas of everything</subfield>
   </datafield>
   <datafield tag="250" ind1=" " ind2=" ">
     <subfield code="a">3rd edition</subfield>
@@ -30,6 +48,21 @@
   </datafield>
   <datafield tag="300" ind1=" " ind2=" ">
     <subfield code="a">1 atlas (250 pages) : color maps ; 45 cm</subfield>
+  </datafield>
+  <datafield tag="336" ind1=" " ind2=" ">
+    <subfield code="a">cartographic image</subfield>
+    <subfield code="b">cri</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield tag="337" ind1=" " ind2=" ">
+    <subfield code="a">audio</subfield>
+    <subfield code="b">s</subfield>
+    <subfield code="2">rdamedia</subfield>
+  </datafield>
+  <datafield tag="338" ind1=" " ind2=" ">
+    <subfield code="a">audio cartridge</subfield>
+    <subfield code="b">sg</subfield>
+    <subfield code="2">rdacarrier</subfield>
   </datafield>
   <datafield tag="490" ind1="0" ind2=" ">
     <subfield code="a">Great atlases of the world ; v. 1</subfield>
@@ -45,6 +78,7 @@
   </datafield>
   <datafield tag="700" ind1="1" ind2=" ">
     <subfield code="a">Ortelius, Abraham</subfield>
+    <subfield code="e">editor</subfield>
   </datafield>
   <datafield tag="856" ind1="4" ind2="0">
     <subfield code="u">https://example.com/atlas</subfield>

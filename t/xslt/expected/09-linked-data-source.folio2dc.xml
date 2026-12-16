@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<srw_dc:dc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:srw_dc="info:srw/schema/1/dc-schema" xsi:schemaLocation="info:srw/schema/1/dc-schema http://www.loc.gov/standards/sru/recordSchemas/dc-schema.xsd">
+  <dc:contributor>Doe, Jane</dc:contributor>
+  <dc:contributor>Roe, Richard</dc:contributor>
+  <dc:identifier>ISBN: 9780000000002</dc:identifier>
+  <dc:identifier>OCLC: 1234567890</dc:identifier>
+  <dc:identifier>2026000001</dc:identifier>
+  <dc:identifier>DOI: 10.1000/ldprimer</dc:identifier>
+  <dc:identifier>ISSN: 1234-5679</dc:identifier>
+  <dc:identifier>local-0009</dc:identifier>
+  <dc:format>unmediated -- volume</dc:format>
+  <dc:format>computer -- online resource</dc:format>
+  <dc:format>text</dc:format>
+  <dc:language>eng</dc:language>
+  <dc:language>fre</dc:language>
+  <dc:date>2026</dc:date>
+  <dc:publisher>Example Press</dc:publisher>
+  <dc:subject>Linked data</dc:subject>
+  <dc:subject>Libraries -- Data processing</dc:subject>
+  <dc:subject>Handbooks and manuals</dc:subject>
+  <dc:title>Linked data for libraries : a primer. Part 1, Foundations</dc:title>
+</srw_dc:dc>

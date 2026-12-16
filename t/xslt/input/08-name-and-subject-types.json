@@ -1,0 +1,20 @@
+{
+  "id": "00000000-0000-4000-8000-000000000008",
+  "hrid": "in00000000008",
+  "source": "FOLIO",
+  "title": "Proceedings of the annual conference",
+  "contributors": [
+    { "name": "International Cataloging Society", "contributorNameTypeId": "2e48e713-17f3-4c13-a9f8-23845bb210aa", "contributorTypeId": null, "contributorTypeText": "issuing body", "primary": true },
+    { "name": "Cataloging Conference (2025 : Stanford, Calif.)", "contributorNameTypeId": "e8b311a6-3b21-43f2-a269-dd9310cb2d0a", "contributorTypeId": null, "contributorTypeText": "host", "primary": false },
+    { "name": "Smith, Pat", "contributorNameTypeId": "2b94c631-fca9-4892-a730-03ee529ffe2a", "contributorTypeId": null, "contributorTypeText": "editor", "primary": false },
+    { "name": "Some Publisher", "contributorNameTypeId": "2e48e713-17f3-4c13-a9f8-23845bb210aa", "contributorTypeId": null, "contributorTypeText": null, "primary": false }
+  ],
+  "subjects": [
+    { "value": "Cataloging -- Congresses", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7", "sourceId": "e894d0dc-621d-4b1d-98f6-6f7120eb0d40", "authorityId": null },
+    { "value": "Libraries", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7", "sourceId": "e894d0dc-621d-4b1d-98f6-6f7120eb0d42", "authorityId": null },
+    { "value": "Metadata", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7", "sourceId": "ffffffff-ffff-4fff-8fff-ffffffffffff", "authorityId": null },
+    { "value": "Information science", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff5b7", "sourceId": null, "authorityId": null },
+    { "value": "Stanford (Calif.)", "typeId": "ffffffff-ffff-4fff-8fff-ffffffffffff", "sourceId": "e894d0dc-621d-4b1d-98f6-6f7120eb0d40", "authorityId": null },
+    { "value": "Conference papers and proceedings", "typeId": "d6488f88-1e74-40ce-81b5-b19a928ff511", "sourceId": "e894d0dc-621d-4b1d-98f6-6f7120eb0d40", "authorityId": null }
+  ]
+}

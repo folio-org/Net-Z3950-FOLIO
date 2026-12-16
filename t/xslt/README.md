@@ -20,6 +20,20 @@ After an intentional change to a stylesheet, an input record or the XSLT process
 
 	XSLT_REGENERATE=1 prove t/xslt
 
+## Testing local stylesheets
+
+To test stylesheets that are not part of this distribution (for example a site's own `usmarc` stylesheet), point `XSLT_EXTRA_DIR` at the directory that holds them:
+
+	XSLT_EXTRA_DIR=/path/to/local/xslt prove t/xslt
+
+Its `*.xsl` files are run against the inputs here, plus any in its own `input/*.json` (which are also run through the stylesheets in `etc/xslt`). The expected outputs for any combination involving that directory are kept in its own `expected/` subdirectory, so creating or regenerating them never writes into this distribution:
+
+	XSLT_EXTRA_DIR=/path/to/local/xslt XSLT_REGENERATE=1 prove t/xslt
+
+A convenient place for such a directory is `etc/EXTRAS/xslt`, since `etc/EXTRAS` is already ignored by git (`etc/.gitignore`) and left out of the distribution (`MANIFEST.SKIP`):
+
+	XSLT_EXTRA_DIR=etc/EXTRAS/xslt prove t/xslt
+
 ## Input records
 
 * `01-minimal` — only `id`, `hrid` and `title`
@@ -29,3 +43,6 @@ After an intentional change to a stylesheet, an input record or the XSLT process
 * `05-empty-values` — nulls and empty lists throughout
 * `06-holdings-without-items` — two holdings records, neither with items
 * `07-unmapped-reference-data` — reference-data IDs that no stylesheet recognises
+* `08-name-and-subject-types` — corporate and meeting contributors, and subjects of several types and sources
+* `09-linked-data-source` — an instance created from a linked-data source (source `BIBFRAME`, with `sourceUri`), populating most of the fields mapped by `folio2usmarc`
+* `10-bibframe-serial` — a real serial instance created from a linked-data source (source `BIBFRAME`), as returned by inventory storage, with stray whitespace in its OCLC number and the conventional leading blanks in its LCCN

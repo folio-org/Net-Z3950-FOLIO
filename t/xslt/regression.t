@@ -18,6 +18,18 @@
 #
 #	XSLT_REGENERATE=1 prove t/xslt
 #
+# To test stylesheets that are kept outside this distribution (for
+# example a site's local "usmarc" stylesheet), point XSLT_EXTRA_DIR at
+# the directory that holds them:
+#
+#	XSLT_EXTRA_DIR=/path/to/local/xslt prove t/xslt
+#
+# Its *.xsl files are run against the inputs here plus any in its own
+# input/*.json subdirectory (which are also run through the stylesheets
+# in etc/xslt). The expected output for any combination involving the
+# extra directory is kept in its own expected/ subdirectory, which
+# XSLT_REGENERATE=1 creates if necessary, so nothing is written here.
+#
 # Note that the expected outputs record CURRENT behaviour, warts and
 # all (for example, folio2usmarc.xsl emits empty subfields for null
 # values). They are a baseline for detecting change, not a statement
@@ -27,6 +39,7 @@ use strict;
 use warnings;
 use FindBin;
 use File::Basename qw(basename);
+use File::Glob qw(bsd_glob);
 use Encode qw(encode_utf8 decode_utf8);
 use Cpanel::JSON::XS qw(decode_json);
 use XML::Parser;
@@ -44,20 +57,35 @@ use Net::Z3950::FOLIO::TransformXML qw(transformXMLRecord);
 
 my $TESTDIR = "$ROOT/t/xslt";
 my $REGENERATE = $ENV{XSLT_REGENERATE};
+my $EXTRADIR = $ENV{XSLT_EXTRA_DIR};
 
-my @inputs = sort glob("$TESTDIR/input/*.json");
-my @stylesheets = sort glob("$ROOT/etc/xslt/*.xsl");
+# Each input and stylesheet is a [ filename, isExtra ] pair
+my @inputs = map { [ $_, 0 ] } sort(bsd_glob("$TESTDIR/input/*.json"));
+my @stylesheets = map { [ $_, 0 ] } sort(bsd_glob("$ROOT/etc/xslt/*.xsl"));
 BAIL_OUT("no input records found in $TESTDIR/input") if !@inputs;
 BAIL_OUT("no stylesheets found in $ROOT/etc/xslt") if !@stylesheets;
 
-foreach my $stylesheet (@stylesheets) {
+if ($EXTRADIR) {
+    BAIL_OUT("XSLT_EXTRA_DIR '$EXTRADIR' is not a directory") if ! -d $EXTRADIR;
+    my @extraStylesheets = sort(bsd_glob("$EXTRADIR/*.xsl"));
+    BAIL_OUT("no stylesheets found in XSLT_EXTRA_DIR '$EXTRADIR'") if !@extraStylesheets;
+    push @stylesheets, map { [ $_, 1 ] } @extraStylesheets;
+    push @inputs, map { [ $_, 1 ] } sort(bsd_glob("$EXTRADIR/input/*.json"));
+    mkdir("$EXTRADIR/expected") if $REGENERATE && ! -d "$EXTRADIR/expected";
+}
+
+foreach my $ss (@stylesheets) {
+    my($stylesheet, $ssIsExtra) = @$ss;
     my $ssName = basename($stylesheet, '.xsl');
     my $xslt = readFile($stylesheet);
 
-    foreach my $input (@inputs) {
+    foreach my $in (@inputs) {
+	my($input, $inIsExtra) = @$in;
 	my $inName = basename($input, '.json');
-	my $label = "$inName via $ssName";
-	my $expectedFile = "$TESTDIR/expected/$inName.$ssName.xml";
+	my $isExtra = $ssIsExtra || $inIsExtra;
+	my $label = ($isExtra ? 'extra: ' : '') . "$inName via $ssName";
+	my $expectedDir = $isExtra ? "$EXTRADIR/expected" : "$TESTDIR/expected";
+	my $expectedFile = "$expectedDir/$inName.$ssName.xml";
 
 	my $output = transform($xslt, readFile($input));
 

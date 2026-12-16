@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<record xmlns="http://www.loc.gov/MARC21/slim">
+  <leader>00000nam a22000003  4500</leader>
+  <controlfield tag="001">in00000000008</controlfield>
+  <datafield tag="110" ind1="2" ind2=" ">
+    <subfield code="a">International Cataloging Society</subfield>
+    <subfield code="e">issuing body</subfield>
+  </datafield>
+  <datafield tag="245" ind1="0" ind2="0">
+    <subfield code="a">Proceedings of the annual conference</subfield>
+  </datafield>
+  <datafield tag="650" ind1=" " ind2="0">
+    <subfield code="a">Cataloging -- Congresses</subfield>
+  </datafield>
+  <datafield tag="650" ind1=" " ind2="2">
+    <subfield code="a">Libraries</subfield>
+  </datafield>
+  <datafield tag="650" ind1=" " ind2="4">
+    <subfield code="a">Metadata</subfield>
+  </datafield>
+  <datafield tag="650" ind1=" " ind2="4">
+    <subfield code="a">Information science</subfield>
+  </datafield>
+  <datafield tag="653" ind1=" " ind2=" ">
+    <subfield code="a">Stanford (Calif.)</subfield>
+  </datafield>
+  <datafield tag="655" ind1=" " ind2="0">
+    <subfield code="a">Conference papers and proceedings</subfield>
+  </datafield>
+  <datafield tag="700" ind1="1" ind2=" ">
+    <subfield code="a">Smith, Pat</subfield>
+    <subfield code="e">editor</subfield>
+  </datafield>
+  <datafield tag="710" ind1="2" ind2=" ">
+    <subfield code="a">Some Publisher</subfield>
+  </datafield>
+  <datafield tag="711" ind1="2" ind2=" ">
+    <subfield code="a">Cataloging Conference (2025 : Stanford, Calif.)</subfield>
+    <subfield code="j">host</subfield>
+  </datafield>
+  <datafield tag="883" ind1="0" ind2=" ">
+    <subfield code="a">Generated from FOLIO inventory instance by Net::Z3950::FOLIO</subfield>
+  </datafield>
+  <datafield tag="999" ind1="f" ind2="f">
+    <subfield code="i">00000000-0000-4000-8000-000000000008</subfield>
+  </datafield>
+</record>
